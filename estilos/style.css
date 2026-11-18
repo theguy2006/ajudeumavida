@@ -6,7 +6,59 @@
   padding: 0px;
   transition: 0.2s;
 }
+/* CONFIGURAÇÃO GERAL */
+* {
+    box-sizing: border-box;
+}
 
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* MENU DE NAVEGAÇÃO */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* CARDS */
+.container-ongs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 22px;
+    width: 100%;
+}
+
+.card-ong {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+}
+
+.card-ong img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* CONTEÚDO */
+main {
+    width: min(100% - 32px, 1200px);
+    margin: auto;
+}
+
+p, h1, h2, h3, a {
+    overflow-wrap: break-word;
+}
 body {
   font-family: var(--fonte-principal);
   font-weight: normal;
@@ -41,12 +93,10 @@ nav > a {
   transition-duration: 0.5s;
 }
 nav a:hover {
-  text-decoration: underline;
   background-color: var(--cor-03);
   border-radius: 10px;
   animation-duration: 0.5;
   color: #a4ebff;
-  margin-bottom: 20px;
   text-shadow: 2px 2px 5px black;
 }
 

@@ -78,7 +78,6 @@
     border-radius: 5px;
     font-weight: bold;
     transition-duration: 0.5s;
-    background-color: ;
          }
          .galera:hover{
             text-decoration: underline;
@@ -106,7 +105,7 @@
     transition-duration: 0.5s;
     color: #a4ebff;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.26);
-    3
+    
 
 }
 main li {

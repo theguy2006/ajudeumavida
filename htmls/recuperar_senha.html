@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar senha | Ajudeuavida</title>
+    <link rel="stylesheet" href="../estilos/login.css">
+</head>
+<body>
+
+<main class="page">
+    <section class="login-layout">
+
+        <header class="brand">
+            <div class="brand-name">Ajudeu<span>avida</span></div>
+            <p class="brand-slogan">Juntos, podemos fazer a diferença</p>
+        </header>
+
+        <div class="login-card">
+
+            <div class="card-heading">
+                <h1>Recuperar senha</h1>
+                <p>Informe seu e-mail para receber o link de recuperação.</p>
+            </div>
+
+            <form id="recuperar-form" class="login-form">
+
+                <label for="email">E-mail</label>
+
+                <div class="input-wrap">
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Seu e-mail"
+                        required
+                    >
+                </div>
+
+                <button class="submit-button" type="submit">
+                    Enviar link →
+                </button>
+
+                <p id="mensagem"></p>
+
+            </form>
+
+            <div class="divider"><span>OU</span></div>
+
+            <a href="login.html" class="create-account">
+                Voltar ao login
+            </a>
+
+        </div>
+    </section>
+</main>
+
+<script type="module" src="js/recuperar-senha.js"></script>
+
+</body>
+</html>

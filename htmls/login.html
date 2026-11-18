@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1f80b8">
+  <title>Entrar | Ajudeuavida</title>
+  <link rel="stylesheet" href="../estilos/login.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="page">
+    <div class="decoration decoration-left" aria-hidden="true">♡</div>
+    <div class="decoration decoration-right" aria-hidden="true">♡</div>
+
+    <section class="login-layout" aria-labelledby="login-title">
+      <header class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <path d="M32 55S7 40 7 22C7 12 14 6 23 6c5 0 8 3 9 7 2-4 6-7 11-7 9 0 15 7 15 16 0 18-26 33-26 33Z"/>
+            <path class="hand" d="M18 29c5-5 9-8 13-8 3 0 4 2 2 4l-5 5m18-1-9 9c-2 2-4 3-7 3H22m5-10 7-6m-3 12 7-7"/>
+          </svg>
+        </div>
+        <div class="brand-name">Ajudeu<span>avida</span></div>
+        <p class="brand-slogan">Juntos, podemos fazer a diferença</p>
+      </header>
+
+      <div class="login-card">
+        <div class="card-heading">
+          <span class="eyebrow">BEM-VINDO DE VOLTA</span>
+          <h1 id="login-title">Acesse sua conta</h1>
+          <p>Entre para continuar fazendo a diferença.</p>
+        </div>
+
+        
+<form class="login-form" id="login-form">
+
+    <label for="email">E-mail</label>
+
+    <div class="input-wrap">
+        <input
+            type="email"
+            id="email"
+            placeholder="seuemail@exemplo.com"
+            autocomplete="email"
+            required
+        >
+    </div>
+
+    <div class="password-heading">
+        <label for="password">Senha</label>
+
+        <a href="recuperar-senha.html" class="forgot-link">
+            Esqueceu a senha?
+        </a>
+    </div>
+
+    <div class="input-wrap">
+        <input
+            type="password"
+            id="password"
+            placeholder="Digite sua senha"
+            autocomplete="current-password"
+            required
+        >
+    </div>
+
+    <button type="submit" class="submit-button">
+        Entrar →
+    </button>
+
+    <p id="mensagem"></p>
+
+</form>
+
+<div class="divider"><span>OU</span></div>
+
+<a class="create-account" href="cadastro.html">
+    Criar uma conta
+</a>
+
+<script type="module" src="js/login.js"></script>
+
+
+        
+
+      <footer class="login-footer">
+        <p class="quote">“Porque eu estava com fome, e me destes de comer...”</p>
+        <span>Mateus 25:35</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova senha | Ajudeuavida</title>
+    <link rel="stylesheet" href="../estilos/login.css">
+</head>
+<body>
+
+<main class="page">
+    <section class="login-layout">
+
+        <header class="brand">
+            <div class="brand-name">Ajudeu<span>avida</span></div>
+        </header>
+
+        <div class="login-card">
+
+            <div class="card-heading">
+                <h1>Nova senha</h1>
+                <p>Escolha uma nova senha para sua conta.</p>
+            </div>
+
+            <form id="nova-senha-form" class="login-form">
+
+                <label for="senha">Nova senha</label>
+
+                <div class="input-wrap">
+                    <input
+                        type="password"
+                        id="senha"
+                        minlength="8"
+                        required
+                        placeholder="Digite sua nova senha"
+                    >
+                </div>
+
+                <label for="confirmar">Confirmar senha</label>
+
+                <div class="input-wrap">
+                    <input
+                        type="password"
+                        id="confirmar"
+                        minlength="8"
+                        required
+                        placeholder="Repita sua nova senha"
+                    >
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Alterar senha →
+                </button>
+
+                <p id="mensagem"></p>
+
+            </form>
+
+        </div>
+    </section>
+</main>
+
+<script type="module" src="../javascript/atualizar-senha.js"></script>
+
+</body>
+</html>
