@@ -1,26 +1,64 @@
+
 function iniciaModal(modalid) {
-  const modal = document.getElementById(modalid);
 
-  // fechamento sempre configurado
-  modal.addEventListener('click', (evento) => {
-    if (evento.target.id === modalid || evento.target.closest('.clo')) {
-      modal.classList.remove('mostrar');
-      localStorage.setItem('modalFechado', modalid); // salva ao fechar
+    const modal = document.getElementById(modalid);
+
+    // Se a página não tiver esse modal, encerra a função
+    if (!modal) {
+        return;
     }
-  });
 
-  // abre sozinho só se o usuário ainda não fechou antes
-  if (localStorage.getItem('modalFechado') !== modalid) {
-    modal.classList.add('mostrar');
-  }
+    // Configura o fechamento
+    modal.addEventListener("click", (evento) => {
+
+        if (
+            evento.target.id === modalid ||
+            evento.target.closest(".clo")
+        ) {
+
+            modal.classList.remove("mostrar");
+
+            localStorage.setItem("modalFechado", modalid);
+
+        }
+
+    });
+
+    // Abre automaticamente apenas se ainda não foi fechado
+    if (localStorage.getItem("modalFechado") !== modalid) {
+
+        modal.classList.add("mostrar");
+
+    }
+
 }
 
+
+// Função para abrir o modal manualmente
 function abrirModal(modalid) {
-  document.getElementById(modalid).classList.add('mostrar');
+
+    const modal = document.getElementById(modalid);
+
+    if (modal) {
+        modal.classList.add("mostrar");
+    }
+
 }
 
-iniciaModal('modallixo');
 
-// o logo sempre consegue abrir, mesmo que já tenha sido fechado antes
-const logo = document.querySelector('.logo');
-logo.addEventListener('click', () => abrirModal('modallixo'));
+// Inicializa o modal de boas-vindas
+iniciaModal("modallixo");
+
+
+// Permite abrir o modal clicando no logo
+const logo = document.querySelector(".logo");
+
+if (logo) {
+
+    logo.addEventListener("click", () => {
+
+        abrirModal("modallixo");
+
+    });
+
+}

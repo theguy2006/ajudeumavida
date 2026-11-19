@@ -176,12 +176,13 @@ main > a:hover {
   color: #002050;
   font-size: 2rem;
   margin-bottom: 10px;
-  text-decoration: underline;
+  text-align: center;
 }
 
 .subtitulo {
   color: #526477;
   margin-bottom: 30px;
+  text-align: center;
 }
 
 /* Grade dos cartões */
@@ -288,5 +289,42 @@ a.paglogin:hover {
   text-decoration: underline;
   color: #a4ebff;
   text-shadow: 2px 2px 5px black;
+}
+
+.card-ong {
+    position: relative;
+}
+
+.botao-favorito {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #777;
+    font-size: 27px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.botao-favorito:hover {
+    transform: scale(1.12);
+}
+
+.botao-favorito.favoritado {
+    color: #e63950;
+}
+
+.botao-favorito:disabled {
+    opacity: 0.6;
+    cursor: wait;
 }
 

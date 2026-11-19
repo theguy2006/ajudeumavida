@@ -38,7 +38,7 @@ form?.addEventListener("submit", async (event) => {
                 full_name: nome
             },
 
-            emailRedirectTo: `${window.location.origin}/login.html`
+            emailRedirectTo: `${window.location.origin}/htmls/login.html`
         }
 
     });

@@ -14,8 +14,8 @@ form.addEventListener("submit", async (event) => {
 
     const { error } = await supabase.auth.resetPasswordForEmail(email, {
 
-        redirectTo:
-            `${window.location.origin}/atualizar-senha.html`
+    redirectTo: 
+    `${window.location.origin}/htmls/atualizar-senha.html`
 
     });
 

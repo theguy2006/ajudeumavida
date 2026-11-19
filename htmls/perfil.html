@@ -1,24 +1,271 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1f80b8">
+
     <title>Minha conta | Ajudeuavida</title>
+
+    <link rel="stylesheet" href="../estilos/perfil.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
 
-    <h1>Minha conta</h1>
+    <!-- CABEÇALHO -->
+    <header class="header">
 
-    <h2 id="nome">Carregando...</h2>
+        <a href="paginicial.html" class="logo">
+            Ajudeumavida<span>.</span>
+        </a>
 
-    <p id="email"></p>
+        <nav>
+            <a href="paginicial.html">Página inicial</a>
+            <a href="perfil.html" class="active">Minha conta</a>
+        </nav>
 
-    <button id="logout">Sair da conta</button>
+    </header>
 
-    <a href="paginicial.html">Página inicial</a>
 
-    <script type="module" src="js/perfil.js"></script>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- APRESENTAÇÃO -->
+        <section class="welcome">
+
+            <div>
+                <span class="welcome-tag">ÁREA DO USUÁRIO</span>
+
+                <h1>Minha conta</h1>
+
+                <p>
+                    Gerencie suas informações no Ajudeuavida.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- CARTÃO DO USUÁRIO -->
+        <section class="profile-card">
+
+            <div class="profile-cover"></div>
+
+            <div class="profile-content">
+
+                <div class="avatar">
+                    <span>U</span>
+                </div>
+
+                <div class="user-info">
+
+                    <span class="account-label">
+                        MINHA CONTA
+                    </span>
+
+                    <h2 id="nome">
+                        Carregando...
+                    </h2>
+
+                    <p id="email">
+                        Carregando e-mail...
+                    </p>
+
+                </div>
+
+                <div class="account-status">
+
+                    <span class="status-dot"></span>
+
+                    Conta conectada
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMAÇÕES PESSOAIS -->
+        <section class="details-card">
+
+            <div class="section-heading">
+
+                <h2>Informações pessoais</h2>
+
+                <p>
+                    Dados associados à sua conta.
+                </p>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <div class="detail-icon">
+                    ✉
+                </div>
+
+                <div>
+
+                    <span>E-mail cadastrado</span>
+
+                    <p id="email-detalhe">
+                        Carregando...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <div class="detail-icon">
+                    ♙
+                </div>
+
+                <div>
+
+                    <span>Nome do usuário</span>
+
+                    <p id="nome-detalhe">
+                        Carregando...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDITAR PERFIL -->
+        <section class="details-card">
+
+            <div class="section-heading">
+
+                <h2>Editar meu perfil</h2>
+
+                <p>
+                    Atualize suas informações pessoais.
+                </p>
+
+            </div>
+
+
+            <form id="perfil-form">
+
+                <div class="form-group">
+
+                    <label for="nome-completo">
+                        Nome completo
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nome-completo"
+                        placeholder="Seu nome completo"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="cidade">
+                        Cidade
+                    </label>
+
+                    <input
+                        type="text"
+                        id="cidade"
+                        placeholder="Sua cidade"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="estado">
+                        Estado
+                    </label>
+
+                    <input
+                        type="text"
+                        id="estado"
+                        placeholder="Ex.: Ceará"
+                    >
+
+                </div>
+
+
+                <p id="mensagem-perfil"></p>
+
+
+                <button type="submit" class="submit-button">
+                    Salvar alterações
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- CONFIGURAÇÕES -->
+        <section class="actions-card">
+
+            <div>
+
+                <h2>Configurações da conta</h2>
+
+                <p>
+                    Encerre sua sessão quando desejar.
+                </p>
+
+            </div>
+
+
+            <button id="logout" class="logout-button">
+                Sair da conta
+            </button>
+
+        </section>
+
+
+        <!-- VOLTAR -->
+        <a href="paginicial.html" class="back-link">
+
+            ← Voltar para a página inicial
+
+        </a>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            © 2026 Ajudeuavida. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="../javascript/perfil.js"></script>
 
 </body>
+
 </html>

@@ -1,184 +1,253 @@
-<!DOCTYPE html>
-<html lang="ptbr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="modal.css">
-    <link rel="stylesheet" href="../estilos/style.css">
-    <link rel="stylesheet" href="../estilos/modal.css">
-    <title>Ajudeumavida</title>
-    <link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
-</head>
-<body>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ajude Uma Vida</title>
+
+    <link rel="stylesheet" href="../estilos/style.css" />
+    <link rel="stylesheet" href="../estilos/modal.css" />
+    <link rel="stylesheet" href="../estilos/pesquisa.css">
+    <script src="/javascript/main.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=search"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="../imagens/favicon.svg" />
+  </head>
+
+  <body>
     <header>
-        <h1>
-            OBRIGADO PELO SEU ACESSO!
-        </h1>
-        <h2>
-            esse e seu primeiro passo para ajudar alguém
-        </h2>
+      <h1>OBRIGADO PELO SEU ACESSO!</h1>
+
+      <h2>Esse é seu primeiro passo para ajudar alguém.</h2>
     </header>
+
     <nav>
-        <a href="paginicial.html">Início</a>
-        <a href="nacionais.html">Causas nacionais</a>
-        <a href="internacional.html">Causas Internacionais</a>
-        <a href="fome.html">Fome</a>
-        <a href="Hospitais.html">Hospitais</a>
-        <a href id="internacional.html">Qual nosso objetivo?</a>
-        <a id="quemsou" href="eu.html">Quem sou eu?</a>
+      <a href="paginicial.html">Início</a>
+
+      <a href="nacionais.html">Causas nacionais</a>
+
+      <a href="internacional.html">Causas Internacionais</a>
+
+      <a href="fome.html">Fome</a>
+
+      <a href="Hospitais.html">Hospitais</a>
+
+      <a href="objetivo.html">Qual nosso objetivo?</a>
+
+      <a id="quemsou" href="eu.html">Quem sou eu?</a>
+      <script src="../javascript/pesquisa.js"></script>
     </nav>
-   
-   
-<main>
-    <section class="ongs">
+
+    <main>
+      
+
+      </div>
+      <section class="ongs">
         <h2>Instituições que transformam vidas</h2>
 
-        <p class="subtitulo">
-            Conheça iniciativas que fazem a diferença.
-        </p>
+        <p class="subtitulo">Conheça iniciativas que fazem a diferença.</p>
 
+        <div class="search">
+        <label for="isearchInput">
+          <span class="material-symbols-outlined"> search </span>
+        </label>
+        <input type="text" name="searchInput" id="isearchInput" placeholder="Pesquisar">
+      </div>
+      <div class="card_container">
         <div class="container-ongs">
+          <!-- HOSPITAL DE AMOR -->
 
-            <article class="card-ong">
-                <img src="../imagens/hamor.jpg"
-                     alt="Hospital de Amor">
+          <article class="card-ong" data-id="hospital-de-amor">
+            <img src="../imagens/hamor.jpg" alt="Hospital de Amor" />
 
-                <div class="conteudo-card">
-                    <h3>Hospital de Amor</h3>
+            <div class="conteudo-card">
+              <h3>Hospital de Amor</h3>
 
-                    <p>
-                        Referência no tratamento oncológico
-                        e no cuidado humanizado.
-                    </p>
+              <p>
+                Referência no tratamento oncológico e no cuidado humanizado.
+              </p>
 
-                    <a href="https://hospitaldeamor.com.br/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Conheça a instituição 
-                    </a>
-                </div>
-            </article>
+              <a
+                href="https://hospitaldeamor.com.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conheça a instituição
+              </a>
+            </div>
+          </article>
 
-            <article class="card-ong">
-                <img src="../imagens/Captura de tela 2026-10-25 211155.png"
-                     alt="Casa Durval Paiva">
+          <!-- CASA DURVAL PAIVA -->
 
-                <div class="conteudo-card">
-                    <h3>Casa Durval Paiva</h3>
+          <article class="card-ong" data-id="casa-durval-paiva">
+            <img
+              src="../imagens/Captura de tela 2026-10-25 211155.png"
+              alt="Casa Durval Paiva"
+            />
 
-                    <p>
-                        Apoio a crianças e adolescentes
-                        em tratamento contra o câncer.
-                    </p>
+            <div class="conteudo-card">
+              <h3>Casa Durval Paiva</h3>
 
-                    <a href="https://www.casadurvalpaiva.org.br/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Conheça a instituição 
-                    </a>
-                </div>
-            </article>
+              <p>
+                Apoio a crianças e adolescentes em tratamento contra o câncer.
+              </p>
 
-            <article class="card-ong">
-                <img src="../imagens/Captura de tela 2026-10-24 091302.png"
-                     alt="Banco de alimentos">
+              <a
+                href="https://www.casadurvalpaiva.org.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conheça a instituição
+              </a>
+            </div>
+          </article>
 
-                <div class="conteudo-card">
-                    <h3>Banco de Alimentos</h3>
+          <!-- BANCO DE ALIMENTOS -->
 
-                    <p>
-                        Iniciativas de combate ao desperdício
-                        e à insegurança alimentar.
-                    </p>
+          <article class="card-ong" data-id="banco-de-alimentos">
+            <img
+              src="../imagens/Captura de tela 2026-10-24 091302.png"
+              alt="Banco de Alimentos"
+            />
 
-                    <a href="https://www.bancodealimentos.org.br/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Conheça a instituição 
-                    </a>
-                </div>
-            </article>
+            <div class="conteudo-card">
+              <h3>Banco de Alimentos</h3>
 
-            <article class="card-ong">
-                <img src="../imagens/Captura de tela 2026-10-25 171347.png"
-                     alt="Banco de alimentos">
+              <p>
+                Iniciativas de combate ao desperdício e à insegurança alimentar.
+              </p>
 
-                <div class="conteudo-card">
-                    <h3>One more child</h3>
+              <a
+                href="https://www.bancodealimentos.org.br/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conheça a instituição
+              </a>
+            </div>
+          </article>
 
-                    <p>
-                        A One More Child é uma organização humanitária cristã que ajuda crianças vulneráveis e famílias em dificuldades, oferecendo alimentação, acolhimento, apoio a mães solteiras e proteção contra o tráfico humano. Seu objetivo é transformar vidas por meio da solidariedade, do cuidado e da esperança.
-                    </p>
+          <!-- ONE MORE CHILD -->
 
-                    <a href="https://onemorechild.org/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Conheça a instituição 
-                    </a>
-                </div>
-            </article>
+          <article class="card-ong" data-id="one-more-child">
+            <img
+              src="../imagens/Captura de tela 2026-10-25 171347.png"
+              alt="One More Child"
+            />
 
-            <article class="card-ong">
-                <img src="../imagens/Captura de tela 2026-10-25 173155.png"
-                     alt="Banco de alimentos">
+            <div class="conteudo-card">
+              <h3>One More Child</h3>
 
-                <div class="conteudo-card">
-                    <h3>Food for the Hungry</h3>
+              <p>
+                A One More Child é uma organização humanitária cristã que ajuda
+                crianças vulneráveis e famílias em dificuldades, oferecendo
+                alimentação, acolhimento, apoio a mães solteiras e proteção
+                contra o tráfico humano.
+              </p>
 
-                    <p>
-                     uma organização humanitária cristã que combate a pobreza e a fome mundial. A instituição apoia comunidades vulneráveis por meio de alimentos, água potável, saúde, educação e capacitação profissional, buscando promover mudanças duradouras na vida de crianças e famílias.
-                    </p>
+              <a
+                href="https://onemorechild.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conheça a instituição
+              </a>
+            </div>
+          </article>
 
-                    <a href="https://onemorechild.org/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Conheça a instituição 
-                    </a>
-                </div>
-            </article>
+          <!-- FOOD FOR THE HUNGRY -->
 
-            <article class="card-ong">
-                <img src="../imagens/hample.png"
-                     alt="Banco de alimentos">
+          <article class="card-ong" data-id="food-for-the-hungry">
+            <img
+              src="../imagens/Captura de tela 2026-10-25 173155.png"
+              alt="Food for the Hungry"
+            />
 
-                <div class="conteudo-card">
-                    <h3>AmpleHarvest</h3>
+            <div class="conteudo-card">
+              <h3>Food for the Hungry</h3>
 
-                    <p>
-                       O AmpleHarvest.org é uma iniciativa social que conecta hortas comunitárias e agricultores a bancos de alimentos, facilitando a doação de alimentos frescos excedentes para pessoas em situação de insegurança alimentar.
-                    </p>
+              <p>
+                Uma organização humanitária cristã que combate a pobreza e a
+                fome mundial. A instituição apoia comunidades vulneráveis por
+                meio de alimentos, água potável, saúde, educação e capacitação
+                profissional.
+              </p>
 
-                    <a href="https://onemorechild.org/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Conheça a instituição 
-                    </a>
-                </div>
-            </article>
-            
-        
-    </section>
-</main>
+              <a
+                href="https://fh.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conheça a instituição
+              </a>
+            </div>
+          </article>
+
+          <!-- AMPLE HARVEST -->
+
+          <article class="card-ong" data-id="ample-harvest">
+            <img src="../imagens/hample.png" alt="AmpleHarvest" />
+
+            <div class="conteudo-card">
+              <h3>AmpleHarvest</h3>
+
+              <p>
+                O AmpleHarvest.org é uma iniciativa social que conecta hortas
+                comunitárias e agricultores a bancos de alimentos, facilitando a
+                doação de alimentos frescos excedentes para pessoas em situação
+                de insegurança alimentar.
+              </p>
+
+              <a
+                href="https://ampleharvest.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conheça a instituição
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+
     <footer class="footer">
-        <p>O sorriso de alguém, as vezes só depende uma ação sua.</p>
+      <p>O sorriso de alguém, às vezes, só depende de uma ação sua.</p>
     </footer>
 
-    
-    <div id="modallixo" class="modalContainer" >
-        <div></div>
-        <div class="modal">
-            <button class="clo">x</button>
-            <h3><span class="sub">Bem vindo!</span> </h3>
-            <p>
-                Existe alguém esperando por uma oportunidade. E ela pode começar com você. O Ajude Uma Vida reúne projetos sociais que fazem a diferença e mostra como você pode participar. Ajude uma vida.
-           
-        </div>
+    <!-- MODAL DE BOAS-VINDAS -->
+
+    <div id="modallixo" class="modalContainer">
+      <div></div>
+
+      <div class="modal">
+        <button class="clo" type="button">x</button>
+
+        <h3>
+          <span class="sub">Bem-vindo!</span>
+        </h3>
+
+        <p>
+          Existe alguém esperando por uma oportunidade. E ela pode começar com
+          você. O Ajude Uma Vida reúne projetos sociais que fazem a diferença e
+          mostra como você pode participar. Ajude uma vida.
+        </p>
+      </div>
     </div>
 
- <!--  -->
- <a href="login.html" class="paglogin" >sua conta</a>
+    <!-- ACESSO À CONTA -->
 
-    <script src="javascript/modal.js"></script>
-</body>
+    <a href="login.html" class="paglogin"> Sua conta </a>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../javascript/modal.js"></script>
+    <script type="module" src="../javascript/favoritos.js"></script>
+  </body>
 </html>
-
