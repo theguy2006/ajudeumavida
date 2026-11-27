@@ -1,7 +1,6 @@
 
 import { supabase } from "./supabase.js";
 
-// Elementos do HTML
 const formulario = document.getElementById("login-form");
 const mensagem = document.getElementById("mensagem");
 
@@ -10,20 +9,13 @@ const campoSenha = document.getElementById("password");
 
 const botao = formulario?.querySelector(".submit-button");
 
-// Verifica se os elementos existem
-if (!formulario || !mensagem || !campoEmail || !campoSenha || !botao) {
-    console.error("Não foi possível encontrar os elementos do formulário de login.");
-} else {
-
-    // Verifica se já existe uma sessão ativa
-    verificarSessao();
+if (formulario && mensagem && campoEmail && campoSenha && botao) {
 
     async function verificarSessao() {
-
         const { data, error } = await supabase.auth.getSession();
 
         if (error) {
-            console.error("Erro ao verificar sessão:", error);
+            console.error(error);
             return;
         }
 
@@ -32,9 +24,9 @@ if (!formulario || !mensagem || !campoEmail || !campoSenha || !botao) {
         }
     }
 
-    // Realiza o login
-    formulario.addEventListener("submit", async (evento) => {
+    verificarSessao();
 
+    formulario.addEventListener("submit", async (evento) => {
         evento.preventDefault();
 
         const email = campoEmail.value.trim();
@@ -45,53 +37,42 @@ if (!formulario || !mensagem || !campoEmail || !campoSenha || !botao) {
             return;
         }
 
-        // Estado de carregamento
         botao.disabled = true;
         mensagem.textContent = "Verificando seus dados...";
 
         try {
-
             const { data, error } = await supabase.auth.signInWithPassword({
-                email: email,
+                email,
                 password: senha
             });
 
             if (error) {
-
-                console.error("Erro no login:", error);
-
-                if (
-                    error.message.includes("Invalid login credentials")
-                ) {
+                if (error.message.includes("Email not confirmed")) {
+                    mensagem.textContent = "Confirme seu e-mail antes de entrar.";
+                } else if (error.message.includes("Invalid login credentials")) {
                     mensagem.textContent = "E-mail ou senha incorretos.";
                 } else {
-                    mensagem.textContent = "Não foi possível realizar o login. Tente novamente.";
+                    mensagem.textContent = error.message;
                 }
 
-                botao.disabled = false;
                 return;
             }
 
             if (!data.session) {
                 mensagem.textContent = "Não foi possível iniciar sua sessão.";
-                botao.disabled = false;
                 return;
             }
 
-            mensagem.textContent = "Login realizado com sucesso!";
+            mensagem.textContent = "Login realizado!";
 
-            // A sessão é persistida pelo Supabase
             window.location.replace("perfil.html");
 
         } catch (erro) {
+            console.error(erro);
+            mensagem.textContent = "Ocorreu um erro inesperado.";
 
-            console.error("Erro inesperado:", erro);
-
-            mensagem.textContent = "Ocorreu um erro. Tente novamente.";
-
+        } finally {
             botao.disabled = false;
         }
-
     });
-
 }
