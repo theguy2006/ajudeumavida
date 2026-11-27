@@ -1,30 +1,41 @@
 
-import { supabase } from "./supabase.js";
+import { supabase } from './supabase.js';
 
-const form = document.getElementById("recuperar-form");
-const mensagem = document.getElementById("mensagem");
+const formulario = document.getElementById('recuperar-form');
+const mensagem = document.getElementById('mensagem');
+const botaoEnviar = document.getElementById('botao-enviar');
 
-form.addEventListener("submit", async (event) => {
-
+formulario.addEventListener('submit', async (event) => {
     event.preventDefault();
 
-    const email = document.getElementById("email").value.trim();
+    const email = document.getElementById('email').value.trim();
 
-    mensagem.textContent = "Enviando solicitação...";
+    mensagem.textContent = 'Enviando e-mail...';
+    botaoEnviar.disabled = true;
 
-    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+    try {
+        const { error } = await supabase.auth.resetPasswordForEmail(email, {
+            redirectTo: new URL(
+                './redefinir-senha.html',
+                window.location.href
+            ).href
+        });
 
-    redirectTo: 
-    `${window.location.origin}/htmls/atualizar-senha.html`
+        if (error) {
+            mensagem.textContent = 'Não foi possível enviar o e-mail. Tente novamente.';
+            console.error(error);
+            return;
+        }
 
-    });
+        mensagem.textContent =
+            'Se esse e-mail estiver cadastrado, você receberá um link para redefinir sua senha.';
 
-    if (error) {
-        mensagem.textContent = "Não foi possível enviar a solicitação.";
-        return;
+        formulario.reset();
+
+    } catch (error) {
+        console.error('Erro:', error);
+        mensagem.textContent = 'Ocorreu um erro. Tente novamente.';
+    } finally {
+        botaoEnviar.disabled = false;
     }
-
-    mensagem.textContent =
-        "Se houver uma conta associada a esse e-mail, você receberá as instruções.";
-
 });
