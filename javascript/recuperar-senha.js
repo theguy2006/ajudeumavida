@@ -22,10 +22,10 @@ formulario.addEventListener('submit', async (event) => {
         });
 
         if (error) {
-            mensagem.textContent = 'Não foi possível enviar o e-mail. Tente novamente.';
-            console.error(error);
-            return;
-        }
+    console.error('Erro do Supabase:', error);
+    mensagem.textContent = error.message;
+    return;
+}
 
         mensagem.textContent =
             'Se esse e-mail estiver cadastrado, você receberá um link para redefinir sua senha.';
