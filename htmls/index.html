@@ -22,7 +22,10 @@
     <header>
       <h1>OBRIGADO PELO SEU ACESSO!</h1>
 
-      <h2>Esse é seu primeiro passo para ajudar alguém.</h2>
+      <h2>Esse é seu primeiro passo para ajudar alguém.</h2> <br>
+      <h2>
+    <span id="digitando"></span><span class="cursor">|</span>
+  </h2>
     </header>
 
     <nav>
@@ -39,7 +42,8 @@
       <a href="objetivo.html">Qual nosso objetivo?</a>
 
       <a id="quemsou" href="eu.html">Quem sou eu?</a>
-      <script src="../javascript/pesquisa.js"></script>
+      
+      <!-- <script src="../javascript/pesquisa.js"></script> -->
     </nav>
 
     <main>
@@ -50,15 +54,31 @@
         <h2>Instituições que transformam vidas</h2>
 
         <p class="subtitulo">Conheça iniciativas que fazem a diferença.</p>
-
-        <div class="search">
-        <label for="isearchInput">
-          <span class="material-symbols-outlined"> search </span>
-        </label>
-        <input type="text" name="searchInput" id="isearchInput" placeholder="Pesquisar">
+        
       </div>
       <div class="card_container">
+        <section class="ongs">
+     <div class="barra-pesquisa">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+      <circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <input type="search" id="pesquisa" placeholder="Pesquisar" aria-label="Pesquisar" />
+  </div>
+
+  <!-- resultados da pesquisa: reaproveita o layout dos seus cards -->
+  <div class="container-ongs" id="lista-cards" hidden></div>
+  <p id="sem-resultados" hidden>Nenhuma instituição encontrada.</p>
+
+  <!-- tudo que já existia, agora dentro de um wrapper -->
+  <div id="conteudo-original">
+    
+
+    <div class="container-ongs">
+      <!-- seus 4 <article class="card-ong"> aqui, sem mudar nada -->
+    </div>
         <div class="container-ongs">
+          
           <!-- HOSPITAL DE AMOR -->
 
           <article class="card-ong" data-id="hospital-de-amor">
@@ -249,5 +269,7 @@
 
     <script src="../javascript/modal.js"></script>
     <script type="module" src="../javascript/favoritos.js"></script>
+    <script src="../javascript/frases.js"></script>
+    <script src="../javascript/pesquisa.js"></script>
   </body>
 </html>

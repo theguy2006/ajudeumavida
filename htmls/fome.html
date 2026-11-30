@@ -6,9 +6,11 @@
     <link rel="stylesheet" href="../estilos/hospitais.css">
     <title>Ajudeumavida</title>
     <link rel="shortcut icon" href="imagnes/Abraço Azul de Conforto.png" type="image/x-icon">
+    <link rel="stylesheet" href="../estilos/pesquisa.css">
+    <link rel="stylesheet" href="../estilos/obj.css">
 </head>
 <body>
-    <header id="fome">
+    <header id="fome" style="padding-top: 40px;">
         <h1>
             FOME
         </h1>
@@ -22,12 +24,33 @@
         <a href="internacional.html">Causas Internacionais</a>
         <a href="fome.html">Fome</a>
         <a href="Hospitais.html">Hospitais</a>
-        <a href="internacional.html">Qual nosso objetivo?</a>
+        <a href="../htmls/objetivo.html">Qual nosso objetivo?</a>
         <a id="quemsou" href="eu.html">Quem sou eu?</a>
     </nav>
      <a class="paglogin" href="login.html">sua conta</a>
 <main>
     <section class="ongs">
+     <div class="barra-pesquisa">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+      <circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <input type="search" id="pesquisa" placeholder="Pesquisar" aria-label="Pesquisar" />
+  </div>
+
+  <!-- resultados da pesquisa: reaproveita o layout dos seus cards -->
+  <div class="container-ongs" id="lista-cards" hidden></div>
+  <p id="sem-resultados" hidden>Nenhuma instituição encontrada.</p>
+
+  <!-- tudo que já existia, agora dentro de um wrapper -->
+  <div id="conteudo-original">
+    
+
+    <div class="container-ongs">
+      <!-- seus 4 <article class="card-ong"> aqui, sem mudar nada -->
+    </div>
+  </div>
+        
         <h2>doação de alimentos</h2>
 
         <p class="subtitulo">
@@ -36,7 +59,7 @@
     <div class="container-ongs">
     
     
-                <article class="card-ong">
+                <article class="card-ong" >
                     <img src="../imagens/Captura de tela 2026-10-24 091302.png"
                          alt="Banco de alimentos">
     
@@ -119,6 +142,7 @@
 <footer class="footer">
         <p>O sorriso de alguém, as vezes só depende uma ação sua.</p>
     </footer>
+<script src="../javascript/in.js"></script>
 </body>
 </html>
 

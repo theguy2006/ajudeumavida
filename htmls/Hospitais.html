@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../estilos/hospitais.css" />
+    <link rel="stylesheet" href="../estilos/pesquisa.css" />
     <title>Ajudeumavida</title>
     <link
       rel="shortcut icon"
@@ -12,7 +13,7 @@
     />
   </head>
   <body>
-    <header id="hospitais">
+    <header id="hospitais" style="padding-top: 40px;">
       <h1>HOSPITAIS</h1>
       <h2>O mundo se tornando mais saudável com apenas um clique seu.</h2>
     </header>
@@ -22,7 +23,7 @@
       <a href="internacional.html">Causas Internacionais</a>
       <a href="fome.html">Fome</a>
       <a href="Hospitais.html">Hospitais</a>
-      <a href="internacional.html">Qual nosso objetivo?</a>
+      <a href="../htmls/objetivo.html">Qual nosso objetivo?</a>
       <a id="quemsou" href="eu.html">Quem sou eu?</a>
     </nav>
      <a class="paglogin" href="login.html">sua conta</a>
@@ -32,8 +33,15 @@
         <h2>Instituições que transformam vidas</h2>
 
         <p class="subtitulo">Conheça iniciativas que fazem a diferença.</p>
-
+        <div class="barra-pesquisa">
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+    <circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="2.5"/>
+    <line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+  </svg>
+  <input type="search" id="pesquisa" placeholder="Pesquisar" aria-label="Pesquisar" />
+</div>
         <div class="container-ongs">
+          
           <article class="card-ong">
             <img src="../imagens/hamor.jpg" alt="Hospital de Amor" />
 
@@ -83,6 +91,8 @@
 
     <footer class="footer">
       <p>O sorriso de alguém, as vezes só depende uma ação sua.</p>
+      <script src="../javascript/in.js"></script>
+
     </footer>
   </body>
 </html>

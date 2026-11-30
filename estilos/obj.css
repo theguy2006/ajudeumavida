@@ -1,0 +1,299 @@
+/* ===== Variáveis (troque aqui para mudar o visual da página toda) ===== */
+:root {
+  --obj-azul-escuro: #002050;
+  --obj-azul: #0b4a85;
+  --obj-azul-claro: #a4ebff;
+  --obj-fundo-suave: #e8f1fa;
+  --obj-texto: #26324a;
+  --obj-borda: #c9ced6;
+}
+
+/* ===== Cabeçalho desta página ===== */
+header#objetivo {
+  background-image:
+    radial-gradient(circle at 85% 20%, rgba(164, 235, 255, 0.22), transparent 45%),
+    linear-gradient(120deg, var(--obj-azul-escuro), var(--obj-azul));
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px 56px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+header#objetivo h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+header#objetivo h2 {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  font-weight: normal;
+  max-width: 640px;
+  margin: 0 auto;
+  color: var(--obj-azul-claro);
+  text-wrap: balance;
+}
+
+/* ===== Conteúdo ===== */
+.pagina-objetivo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 56px 24px 80px;
+  color: var(--obj-texto);
+  line-height: 1.7;
+}
+
+.pagina-objetivo h2 {
+  color: var(--obj-azul-escuro);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  margin-bottom: 12px;
+  text-wrap: balance;
+}
+
+.pagina-objetivo ::selection {
+  background: var(--obj-azul-claro);
+  color: var(--obj-azul-escuro);
+}
+
+/* ===== Declaração principal ===== */
+.declaracao {
+  margin-bottom: 72px;
+  padding-left: 24px;
+  border-left: 5px solid var(--obj-azul);
+}
+
+.frase-principal {
+  color: var(--obj-azul-escuro);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: bold;
+  line-height: 1.35;
+  margin-bottom: 20px;
+  text-wrap: balance;
+}
+
+.declaracao p:not(.frase-principal) {
+  max-width: 62ch;
+  font-size: 1.1rem;
+}
+
+/* ===== Blocos ===== */
+.bloco {
+  margin-bottom: 72px;
+}
+
+.bloco-intro {
+  max-width: 62ch;
+  margin-bottom: 28px;
+}
+
+/* ===== Lista de causas ===== */
+.lista-causas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 2px solid var(--obj-azul-escuro);
+}
+
+.lista-causas li {
+  border-bottom: 1px solid var(--obj-borda);
+}
+
+.lista-causas a {
+  position: relative;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 8px 24px;
+  padding: 22px 48px 22px 12px;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.3s ease, padding-left 0.3s ease;
+  
+}
+
+/* Setinha que indica que a linha é clicável */
+.lista-causas a::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  border-top: 3px solid var(--obj-azul);
+  border-right: 3px solid var(--obj-azul);
+  transform: translateY(-50%) rotate(45deg);
+  transition: right 0.3s ease;
+}
+
+.lista-causas a:hover,
+.lista-causas a:focus-visible {
+  background-color: var(--obj-fundo-suave);
+  padding-left: 20px;
+  outline: none;
+}
+
+.lista-causas a:hover::after,
+.lista-causas a:focus-visible::after {
+  right: 12px;
+}
+
+.lista-causas a:focus-visible {
+  box-shadow: inset 0 0 0 3px var(--obj-azul);
+}
+
+.lista-causas strong {
+  color: var(--obj-azul);
+  font-size: 1.15rem;
+}
+
+/* ===== Passos (a numeração faz sentido: é uma sequência) ===== */
+.passos {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+  counter-reset: passo;
+}
+
+.passos li {
+  position: relative;
+  counter-increment: passo;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  column-gap: 20px;
+  padding-bottom: 32px;
+}
+
+.passos li:last-child {
+  padding-bottom: 0;
+}
+
+/* Linha ligando um passo ao próximo */
+.passos li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 25px;
+  top: 52px;
+  bottom: 0;
+  width: 2px;
+  background: var(--obj-borda);
+}
+
+.passos li::before {
+  content: counter(passo);
+  grid-row: span 2;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--obj-azul-escuro);
+  color: var(--obj-azul-claro);
+  font-size: 1.4rem;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 32, 80, 0.3);
+}
+
+.passos h3 {
+  color: var(--obj-azul-escuro);
+  font-size: 1.2rem;
+  margin: 0;
+  align-self: end;
+}
+
+.passos p {
+  margin: 4px 0 0;
+  max-width: 56ch;
+}
+
+/* ===== Chamada final ===== */
+.chamada {
+  background-image:
+    radial-gradient(circle at 90% 10%, rgba(164, 235, 255, 0.2), transparent 50%),
+    linear-gradient(120deg, var(--obj-azul-escuro), var(--obj-azul));
+  color: #fff;
+  border-radius: 16px;
+  padding: 52px 32px;
+  text-align: center;
+  box-shadow: 0 10px 28px rgba(0, 32, 80, 0.3);
+}
+
+.chamada h2 {
+  color: #fff;
+  max-width: 24ch;
+  margin: 0 auto 8px;
+}
+
+.chamada p {
+  margin-bottom: 28px;
+  color: var(--obj-azul-claro);
+  font-size: 1.15rem;
+}
+
+.botao-chamada {
+  display: inline-block;
+  padding: 14px 32px;
+  background: var(--obj-azul-claro);
+  color: var(--obj-azul-escuro);
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 40px;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.botao-chamada:hover,
+.botao-chamada:focus-visible {
+  background: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  outline: none;
+}
+
+.botao-chamada:focus-visible {
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.5);
+}
+
+/* ===== Tablet e celular ===== */
+@media (max-width: 700px) {
+  .lista-causas a {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 600px) {
+  header#objetivo {
+    padding: 32px 16px 40px;
+  }
+
+  .pagina-objetivo {
+    padding: 40px 18px 60px;
+  }
+
+  .declaracao {
+    padding-left: 16px;
+    margin-bottom: 56px;
+  }
+
+  .bloco {
+    margin-bottom: 56px;
+  }
+
+  .chamada {
+    padding: 38px 20px;
+  }
+}
+
+/* ===== Acessibilidade ===== */
+@media (prefers-reduced-motion: reduce) {
+  .lista-causas a,
+  .lista-causas a::after,
+  .botao-chamada {
+    transition: none;
+  }
+
+  .botao-chamada:hover,
+  .botao-chamada:focus-visible {
+    transform: none;
+  }
+}
